@@ -17,3 +17,9 @@ class RunState(StrEnum):
 class Verdict(StrEnum):
     APPROVE = "approve"
     REJECT = "reject"
+
+
+class StudyState(StrEnum):
+    SEALED = "sealed"
+    AWAITING_COLLECTION = "awaiting_collection"
+    REVEALED = "revealed"
